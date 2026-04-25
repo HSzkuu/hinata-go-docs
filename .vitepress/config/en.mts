@@ -2,11 +2,13 @@ import { defineConfig, type DefaultTheme } from 'vitepress'
 
 export const en = defineConfig({
   lang: 'en-US',
-  title: "HINATA Manual",
-  description: "General-purpose Multifunctional Arcade Game Card Reader",
+  title: "HINATA Go Manual",
+  description: "While connecting via HINATA AimeIO, turns your mobile phone into a card reader or QR code scanner for arcade games, and can be used with various other devices.",
 
   themeConfig: {
     nav: [
+      { text: 'HINATA Card Reader Device', link: 'https://hinata.neri.moe' },
+      { text: 'GitHub', link: 'https://github.com/Project-HINATA/hinata_go' }
     ],
 
     sidebar: [
@@ -14,65 +16,44 @@ export const en = defineConfig({
         text: 'Quick Start',
         collapsed: false,
         items: [
-          { text: 'Introduction & First Use', link: '/en/quickstart' }
+          {text: 'Getting Started', link: '/en/quickstart'},
         ]
         
       },
       {
-        text: 'Configure Games',
+        text: 'Features',
         collapsed: false,
         items: [
-              {
-                text: 'SEGA Games',
-                collapsed: true,
-                items: [
-                  { text: 'Configuration Instructions', link: '/en/game-setting/sega/' },
-                  { text: 'Official Serial Protocol', 
-                    collapsed: true,
-                    items: [
-                      { text: 'Usage Instructions', link: '/en/game-setting/sega/serial/'},
-                      { text: 'Modifying Required COM Port', link: '/en/game-setting/sega/serial/com_port'}
-                    ]
-                  },
-                  { text: 'AimeIO',
-                    collapsed: true,
-                    items: [
-                      { text: 'Usage Instructions', link: '/en/game-setting/sega/aimeio/' },
-                      { text: 'Extension Features', link: '/en/game-setting/sega/aimeio/extension' }
-                    ] 
-                  },
-                  { text: 'In-Game Card Reader Test', link: '/en/game-setting/sega/in_game_test' },
-                  { text: 'Q&A', link: '/en/game-setting/sega/qa' }
-                ]
+              { text: 'Read Card Information', link: '/en/features/read-card-info' },
+              { text: 'Connect to Arcade Games as a Card Reader', link: '/en/features/game-connection' },
+              { text: 'Configure & Update HINATA Card Reader', link: '/en/features/hinata-card-reader' },
+              { text: 'Card Management', link: '/en/features/cards' }
+            ]
+        }
+    ],
 
-              },
-              { text: 'KONAMI Games', link: '/en/game-setting/konami/' },
-              { text: 'Bandai Namco Games', link: '/en/game-setting/bandai-namco/' }
-            ]
-        },
-        {
-          text: 'Modify Card Reader Settings',
-          collapsed: false,
-          items: [
-            { text: 'HINATA Control Center', link: '/en/hcc/' }
-          ]
-        },
-        {
-            text: 'Firmware Update',
-            collapsed: true,
-            items: [
-              { text: 'Update Instructions', link: '/en/update/' },
-              { text: 'Changelog', link: '/en/update/changelog' }
-            ]
-        },
-        { text: 'Ecosystem',
-          collapsed: true,
-          items: [
-            { text: 'PN532 Passthrough Ecosystem', link: '/en/integration/pn532/' },
-            { text: 'For Developer', link: '/en/integration/rustlib/' }
-          ]
-        },
-      { text: 'Purchase & Support', link: '/en/purchase_contact' }
-    ]
+    docFooter: {
+      prev: 'Previous',
+      next: 'Next'
+    },
+
+    outline: {
+      label: 'Page Navigation'
+    },
+
+    lastUpdated: {
+      text: 'Last updated on',
+      formatOptions: {
+        dateStyle: 'short',
+        timeStyle: 'medium'
+      }
+    },
+
+    langMenuLabel: 'Multi-language',
+    returnToTopLabel: 'Back to top',
+    sidebarMenuLabel: 'Menu',
+    darkModeSwitchLabel: 'Theme',
+    lightModeSwitchTitle: 'Switch to light mode',
+    darkModeSwitchTitle: 'Switch to dark mode'
   }
 })

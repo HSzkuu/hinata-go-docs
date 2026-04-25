@@ -1,12 +1,12 @@
-# 连接游戏作为读卡器
+# Connect to Arcade Games as a Card Reader
 
-## SEGA 游戏配置
+## SEGA Game Configuration
 
-> **以下配置均以 HINATA 公共刷卡服务器 ( `aime-ws.neri.moe` ) 为例，请确保你的网络环境可以正常访问 Cloudflare 的服务**
+> **The following configuration uses the HINATA public card reader server ( `aime-ws.neri.moe` ) as an example. Please ensure your network environment can access Cloudflare services.**
 
-### 配置 Segatools
+### Configure Segatools
 
-1. 首先在你的游戏部署 [HINATA AimeIO](https://hinata.neri.moe/game-setting/sega/hinata-client/) ，然后配置远程刷卡服务器，使用文本直接编辑或使用 HINATA Client 图形化编辑均可
+1. First, deploy [HINATA AimeIO](https://hinata.neri.moe/game-setting/sega/hinata-client/) to your game. Then configure the remote card server. You can edit the `segatools.ini` directly or use the HINATA Client
     ```ini
     [aime]
     enable=1
@@ -17,32 +17,31 @@
     ```
     ![hc-aimeio-advanced](assets/hc-aimeio-advanced.png)
 
-    **将 `REPLACEME` 替换为你自定义的一串英文字符串，并确保够唯一，否则可能会和他人重复**
-2. 在 [Release](https://github.com/nerimoe/hinata_go/releases) 内下载最新版本的 HINATA Go，安装并打开
-3. 在软件内添加一个 Instance，名称自定义，URL 则配置为 `https://aime-ws.neri.moe/REPLACEME`，如图所示：![instance](assets/instance.jpg)
+    **Replace `REPLACEME` with your custom serial string, and make sure it's unique enough to avoid conflicts with others.**
+2. Download the latest version of HINATA Go from [Downloads](#downloads), install, and open it.
+3. Add an Instance in the app, customize the name, and configure the URL as `https://aime-ws.neri.moe/REPLACEME`, as shown below ![instance](assets/instance.jpg)
+4. Run the game and start your experience.
 
-4. 打开游戏开始玩？！
-
-## KONAMI 游戏配置
+## KONAMI Game Configuration
 
 ### SpiceAPI
-> **⚠️ 目前尚未搭建SpiceAPI的转发服，所以只能局域网使用，当然你也可以使用cloudflared自行转发**
-1. 打开 `spicecfg.exe`
-2. 找到 spiceapi 的配置项，设置port，密码留空
-3. 在 HINATA Go 内添加一个Instance，URL配置为 `你电脑IP:Spice监听端口`，例如 `192.168.0.114:1145`，不需要带 `http://`
+> **⚠️ Since there is currently no forwarding server set up for SpiceAPI, it can only be used on a local network. Well, you can also use cloudflared for forwarding yourself.**
+1. Run `spicecfg.exe`.
+2. Find the SpiceAPI configuration, set the port, and leave the password blank.
+3. Add an Instance in HINATA Go, configure the URL as `<Your_IP_Address>:<Spice_Listening_Port>`, e.g. `192.168.0.114:1145`. No need to add `http://` from the begin.
 
-## 发送 刷卡
+## Send
 
-### Normal 模式
+### Normal Mode
 
-在刷卡后，往下滑有两个按钮，点击右边的发送按钮并选择实例即可刷卡
+After scaning the card, slide down to see two buttons. Click the **SEND** button on the right and select the instance to read the card.
 
-![save-send](assets/save-send.png)
+![save-send](assets/save-send.jpg)
 
 ![select-instance](assets/select-instance.jpg)
 
-### Sender 模式
+### Sender Mode
 
-请先选择实例后使用设备的 NFC 进行刷卡，刷卡后自动发送
+Please select the instance first, then use the device's NFC to scan the card. It will automatically send after scaning.
 
 ![sender-mode](assets/sender-mode.jpg)

@@ -1,39 +1,38 @@
-# 读取卡片信息
+# Read Card Information
 
-## 可读取卡片类型
+## Readable Card Types
 
 * [**Amusement IC**](#amusement-ic)
-* [**旧版 Aime**](#旧版-aime-大部分兼容卡)
+* [**Legacy Aime**](#legacy-aime-most-aime-compatible-cards)
 * [**Bandai Namco Passport**](#bandai-namco-passport-bana-passport)
 * **E-Amusement Pass**
 * **FeliCa**
 
-## 如何读取
+## How to Read
 
-将卡片置于移动设备 NFC 识别区域，即可读取卡片信息，如：
+Place the card on the NFC recognition area of the mobile device to read the card information, as shown:
 
 ![scan-card](assets/scan-card.png)
 
-或连接 HINATA 读卡器进行识别，如：
+Or connect to the HINATA Card Reader for recognition, as shown:
 
 ![scan-card-by-hinata](assets/scan-card-by-hinata.png)
 
-## 保存卡片
+## Save Card
 
-在刷卡后，往下滑有两个按钮，点击左边的保存按钮并自定义名称和文件夹即可保存
+After swiping the card, slide down to see two buttons. Click the save button on the left and customize the name and folder to save.
 
-![save-send](assets/save-send.png)
+![save-send](assets/save-send.jpg)
 
 ![save-card](assets/save-card.jpg)
 
-
-## 读取信息
+## Read Information
 
 ### Amusement IC
 
 ![card-info-aic](assets/card-info-aic.png)
 
-### 旧版 Aime / 大部分兼容卡
+### Legacy Aime / Most Aime Compatible Cards
 
 ![card-info-m1aime](assets/card-info-m1aime.png)
 

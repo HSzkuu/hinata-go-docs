@@ -1,22 +1,22 @@
-# 卡片管理
+# Card Management
 
-切换到 **卡片** 栏目，即可管理卡片
+Switch to the **Cards** section to manage cards.
 
-## 文件夹
+## Folders
 
-默认拥有 1 个文件夹：收藏  
-以及 **历史**  
-**收藏** 是应用的默认文件夹，可以保存卡片或添加卡片使用  
-**历史** 会保存曾经刷过的卡供使用、
+By default, there is 1 folder: **Favorites**  
+Plus **History**  
+**Favorites** is the default folder of the application, which can save cards or add cards for use.  
+**History** saves cards that have been scanned before for use.
 
 ![folders](assets/folders.jpg)
 
-### 添加卡片
+### Add Card
 
-点击右下角下方的 **添加卡片** 按钮进入手动添加卡片界面
+Click the **Add Card** button at the bottom right to enter the manual card addition interface.
 
 ![add-card-new-folder](assets/add-card-new-folder.jpg)
 
 ![add-card](assets/add-card.jpg)
 
-Access Code 必须为 **非 3 开头的 20 位数字**
+Access Code must be **a 20-digit number not starting with 3**

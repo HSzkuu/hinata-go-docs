@@ -1,19 +1,19 @@
-# HINATA 读卡器配置 & 更新
+# Configure & Update HINATA Card Reader
 
-## 连接
+## Connection
 
-使用一根数据线将移动设备与 HINATA 读卡器相连接，使移动设备可访问 HINATA 读卡器
+Use a data cable to connect the mobile device to the HINATA Card Reader, so that the mobile device can access the HINATA Card Reader.
 
-可能会弹出如下窗口，请点击确定
+A window may pop up as shown below. Please click OK.
 
 ![connect-hinata](assets/connect-hinata.jpg)
 
-## 使用
+## Usage
 
-连接完成后，可点击屏幕下方此栏进入详细界面：
+After connection is complete, you can click this bar at the bottom of the screen to enter the detailed interface:
 
 ![hinata-device](assets/hinata-device.jpg)
 
-详细界面如下，可在这里配置或更新 HINATA 设备
+The detailed interface is as follows. You can configure or update the HINATA device here.
 
 ![hinata-configuration](assets/hinata-configuration.jpg)

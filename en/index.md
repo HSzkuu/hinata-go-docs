@@ -4,17 +4,17 @@ layout: home
 
 hero:
   name: "HINATA Go"
-  tagline: "配合 HINATA AimeIO 让你的手机变成刷卡器或扫码游玩家用街机游戏，并可以与各种其他设备协同使用。"
+  tagline: "While connecting via HINATA AimeIO, turns your mobile phone into a card reader or QR code scanner for arcade games, and can be used with various other devices."
   actions:
     - theme: brand
-      text: 快速开始
+      text: Quick Start
       link: ./quickstart
     - theme: brand
       text: GitHub
       link: https://github.com/Project-HINATA/hinata_go
 
 features:
-  - title: 读取卡片信息
-  - title: 连接游戏作为读卡器
-  - title: HINATA 读卡器配置 & 更新
+  - title: Read Card Information
+  - title: Connect to Arcade Games as a Card Reader
+  - title: Configure & Update HINATA Card Reader
 ---
